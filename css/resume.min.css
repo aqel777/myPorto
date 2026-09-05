@@ -429,6 +429,18 @@
         background-color: #6395EE;
     }
 
+section.resume-section .resume-item .resume-content p {
+  margin-bottom: 0.5rem;
+}
+
+section.resume-section .resume-item .resume-content p:last-child {
+  margin-bottom: 0;
+}
+
+section.resume-section .resume-item .resume-date {
+  align-self: flex-start;
+}
+
     .project-card {
       width: 300px; /* Ukuran konsisten */
       height: 400px; /* Ukuran konsisten */
@@ -447,6 +459,25 @@
     .project-card h3, 
     .project-card p {
       margin: 0; /* Menghilangkan margin default */
+    }
+
+    .project-skills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .project-skills span {
+      display: inline-block;
+      padding: 6px 10px;
+      border-radius: 4px;
+      background-color: #212529;
+      color: #ffffff;
+      font-size: 0.85rem;
+      line-height: 1.2;
+      white-space: nowrap;
     }
     
     
