@@ -479,6 +479,284 @@ section.resume-section .resume-item .resume-date {
       line-height: 1.2;
       white-space: nowrap;
     }
+
+    .project-card {
+      cursor: pointer;
+    }
+
+    .projects-container > a:focus .project-card,
+    .projects-container > .project-card[role="button"]:focus {
+      outline: 3px solid #bd5d38;
+      outline-offset: 3px;
+    }
+
+    .project-modal-dialog {
+      width: 100vw;
+      max-width: none;
+      height: 100vh;
+      margin: 0;
+    }
+
+    #projectModal .modal-content {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      height: 100vh;
+      border: 0;
+      border-radius: 0;
+    }
+
+    .project-modal-header {
+      flex: 0 0 auto;
+      padding: 1rem clamp(1rem, 4vw, 3rem);
+    }
+
+    .project-modal-header .modal-title {
+      font-size: 1.5rem;
+    }
+
+    #projectModal .project-modal-body {
+      flex: 1 1 auto;
+      min-height: 0;
+      max-height: none;
+      overflow-y: auto;
+      padding: 2.5rem clamp(1rem, 5vw, 4rem);
+    }
+
+    .project-detail-content {
+      width: 100%;
+      max-width: 1440px;
+      margin: 0 auto;
+    }
+
+    .project-detail-section {
+      margin: 0 0 3rem;
+      padding-bottom: 3rem;
+    }
+
+    .project-detail-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.75fr);
+      align-items: start;
+      gap: clamp(2rem, 6vw, 6rem);
+    }
+
+    .project-detail-process:not(.has-process-media) {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .project-detail-skills:not(.has-skill-media) {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .project-detail-section h2 {
+      margin: 0 0 1.5rem;
+      color: #111;
+      font-size: clamp(2rem, 3vw, 2.7rem);
+    }
+
+    .project-detail-section p {
+      margin: 0;
+      font-size: 1.05rem;
+      line-height: 1.7;
+    }
+
+    #projectModal .project-objectives-label {
+      margin-top: 0.85rem;
+      font-weight: 700;
+    }
+
+    .project-process-list {
+      margin: 0;
+      padding-left: 1.5rem;
+    }
+
+    .project-process-list li {
+      margin-bottom: 1.5rem;
+      padding-left: 0.4rem;
+    }
+
+    .project-process-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .project-process-list li::marker {
+      color: #bd5d38;
+      font-weight: 700;
+    }
+
+    .project-process-list strong {
+      display: block;
+      margin-bottom: 0.35rem;
+    }
+
+    .project-process-list p {
+      color: #6c757d;
+    }
+
+    .project-detail-list {
+      margin: 0.75rem 0 0;
+      padding-left: 1.5rem;
+    }
+
+    .project-detail-list > li {
+      margin-bottom: 0.85rem;
+      padding-left: 0.35rem;
+    }
+
+    .project-detail-list > li::marker {
+      color: #bd5d38;
+    }
+
+    .project-skill-list {
+      padding-left: 0;
+      list-style: none;
+    }
+
+    .project-skill-list > li {
+      margin-bottom: 1.25rem;
+      padding-left: 0;
+    }
+
+    .project-skill-list strong {
+      display: block;
+      margin-bottom: 0.35rem;
+    }
+
+    .project-skill-list p {
+      color: #6c757d;
+    }
+
+    .project-media-container {
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      min-width: 0;
+    }
+
+    .project-modal-image,
+    .project-process-images img,
+    .project-skills-images img {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      max-height: 48vh;
+      border-radius: 6px;
+      object-fit: contain;
+    }
+
+    .project-process-images,
+    .project-skills-images {
+      display: grid;
+      width: 100%;
+      gap: 1rem;
+    }
+
+    .project-detail-skills {
+      border-bottom: 0;
+    }
+
+    .project-detail-skills .project-media-container {
+      padding-top: 0.5rem;
+    }
+
+    .project-modal-video-container {
+      max-width: 1000px;
+      margin: 0 auto 2rem;
+    }
+
+    .project-modal-video-container h2 {
+      margin: 0 0 1.5rem;
+      color: #111;
+      font-size: clamp(2rem, 3vw, 2.7rem);
+    }
+
+    .project-modal-videos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .project-modal-video-item {
+      min-width: 0;
+      margin: 0;
+    }
+
+    .project-modal-video {
+      display: block;
+      width: 100%;
+      max-height: 70vh;
+      border-radius: 6px;
+      background: #000;
+    }
+
+    .project-modal-video-item figcaption {
+      margin-top: 0.5rem;
+      color: #6c757d;
+      text-align: center;
+    }
+
+    #projectModal [hidden] {
+      display: none !important;
+    }
+
+    .project-modal-footer {
+      display: flex;
+      flex: 0 0 auto;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.75rem clamp(1rem, 4vw, 3rem);
+    }
+
+    .project-modal-pagination {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .project-modal-position {
+      min-width: 6rem;
+      text-align: center;
+    }
+
+    @media (max-width: 767px) {
+      .project-modal-header {
+        padding: 0.75rem 1rem;
+      }
+
+      #projectModal .project-modal-body {
+        padding: 1.5rem 1rem;
+      }
+
+      .project-detail-layout {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+
+      .project-detail-section {
+        margin-bottom: 2rem;
+        padding-bottom: 2rem;
+      }
+
+      .project-modal-image,
+      .project-process-images img,
+      .project-skills-images img {
+        max-height: 40vh;
+      }
+
+      .project-modal-footer {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0.75rem 1rem;
+      }
+
+      .project-modal-pagination {
+        order: 1;
+        width: 100%;
+        justify-content: center;
+      }
+    }
     
     
     
